@@ -121,14 +121,14 @@ img {
 /* HERO */
 
 .hero {
-  min-height: 760px;
-  height: 100vh;
-  max-height: 950px;
-  padding: 125px 7% 60px;
+  min-height: 700px;
+  height: auto;
+  max-height: none;
+  padding: 125px 7% 65px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.9fr 1.1fr;
   align-items: center;
-  gap: 6%;
+  gap: 5%;
 }
 
 .hero-content {
@@ -197,7 +197,8 @@ img {
 }
 
 .hero-image {
-  height: min(72vh, 700px);
+  width: 100%;
+  height: min(65vw, 620px);
   min-height: 460px;
   position: relative;
   overflow: hidden;
@@ -206,7 +207,10 @@ img {
 }
 
 .hero-image img {
-  object-position: center 30%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
   transition: transform 1s;
 }
 
@@ -682,7 +686,7 @@ footer a {
   }
 
   .hero-image {
-    height: 520px;
+    height: min(115vw, 520px);
     min-height: 0;
   }
 
@@ -899,7 +903,7 @@ footer a {
       </div>
       <div class="gallery-caption">
         <h3>Portrait Study</h3>
-        <span>01 / Portrait</span>
+        <span>02 / Portrait</span>
       </div>
     </article>
 
@@ -910,7 +914,7 @@ footer a {
       </div>
       <div class="gallery-caption">
         <h3>Editorial Form</h3>
-        <span>02 / Editorial</span>
+        <span>01 / Editorial</span>
       </div>
     </article>
 
@@ -932,7 +936,7 @@ footer a {
       </div>
       <div class="gallery-caption">
         <h3>Side Perspective</h3>
-        <span>04 / Editorial</span>
+        <span>05 / Editorial</span>
       </div>
     </article>
 
@@ -943,18 +947,18 @@ footer a {
       </div>
       <div class="gallery-caption">
         <h3>Natural Expression</h3>
-        <span>05 / Portrait</span>
+        <span>04 / Portrait</span>
       </div>
     </article>
 
-    <article class="gallery-item reveal" data-category="fullbody">
+    <article class="gallery-item reveal" data-category="portrait">
       <div class="gallery-image">
         <img src="images/fullbody.jpg"
-          alt="Full body fashion photography">
+          alt="Knee-up model portrait">
       </div>
       <div class="gallery-caption">
-        <h3>Complete Silhouette</h3>
-        <span>06 / Full Body</span>
+        <h3>Knee-Up Portrait</h3>
+        <span>06 / Portrait</span>
       </div>
     </article>
 
