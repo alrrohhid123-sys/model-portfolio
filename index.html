@@ -121,12 +121,12 @@ img {
 /* HERO */
 
 .hero {
-  min-height: 700px;
+  min-height: 760px;
   height: auto;
   max-height: none;
   padding: 125px 7% 65px;
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 0.95fr 1.05fr;
   align-items: center;
   gap: 5%;
 }
@@ -198,8 +198,9 @@ img {
 
 .hero-image {
   width: 100%;
-  height: min(65vw, 620px);
-  min-height: 460px;
+  height: min(72vh, 680px);
+  min-height: 500px;
+  aspect-ratio: 4 / 5;
   position: relative;
   overflow: hidden;
   background: #deded9;
@@ -210,7 +211,7 @@ img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  object-position: center top;
+  object-position: center center;
   transition: transform 1s;
 }
 
@@ -686,8 +687,9 @@ footer a {
   }
 
   .hero-image {
-    height: min(115vw, 520px);
+    height: min(125vw, 560px);
     min-height: 0;
+    aspect-ratio: 4 / 5;
   }
 
   .intro-strip {
